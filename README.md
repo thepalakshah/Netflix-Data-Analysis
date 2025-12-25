@@ -80,32 +80,3 @@ netflix-data-analysis/
 ## 👤 Author
 
 **Palak Shah**  
-
-
-
-## 📄 License
-
-MIT License
-
----
-
-⭐ Star this repo if you found it helpful!
-```
-
-4. **Replace:**
-   - `YOUR_USERNAME` → your GitHub username
-   - `your.email@example.com` → your email
-   - LinkedIn link
-
-5. **Save** (Ctrl+S)
-
----
-
-## 🎯 **Step 3: Your Folder Should Now Have:**
-```
-netflix-data-analysis/
-├── Netflix_Data_Project.ipynb   ✅
-├── netflix_data.csv             ✅ (will be ignored)
-├── README.md                    ✅
-├── requirements.txt             ✅
-└── .gitignore                   ✅
